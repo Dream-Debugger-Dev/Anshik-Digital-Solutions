@@ -74,6 +74,258 @@ A recurring service, not a one-time setup. The monthly scope must state the numb
 ### Website Care & Maintenance — from ₹1,999/month
 A recurring service with a written monthly allowance for backups/health checks, minor content edits and basic technical checks. New pages, feature development, emergency recovery and third-party charges are excluded unless agreed.
 
+
+## 2A. Client-facing package scope sheets (detailed)
+
+The following is the operational definition of each advertised package. Treat these limits as part of the price, not informal suggestions. Anything outside the stated scope must be quoted and approved separately before work starts.
+
+### Package 1 — Google Business Profile Setup & Optimization
+**Price:** ₹4,999 one-time
+
+**Included**
+- One business and one Google Business Profile location.
+- Initial discovery call / requirements checklist (up to 30 minutes).
+- Review of business name, address/service area, phone, website, business hours and primary business category.
+- Profile creation or setup assistance, or optimization of an existing eligible profile.
+- Selection/configuration of one primary category and up to 3 relevant additional categories where suitable and available.
+- Business description drafting using information supplied/approved by the client.
+- Configuration of services/products where relevant (up to 10 entries).
+- Upload/organization of up to 10 client-supplied, suitable images (logo, cover and business photos).
+- Add website, phone, hours, service area, contact details and appointment/booking link if the client already has one.
+- Basic review-response guidance and a review-request link/QR instructions (no review manipulation).
+- One consolidated correction round.
+- Handover checklist and 30-minute walkthrough.
+
+**Not included**
+- Guarantee of profile verification, reinstatement, approval, ranking, calls, leads or sales.
+- Google support escalation or suspension appeal/reinstatement work.
+- Creation of fake reviews, paid reviews, review gating or guaranteed review volume.
+- Professional photography/video, logo design or image retouching.
+- Ongoing posts, review replies, Q&A monitoring or monthly profile management.
+- Multiple branches/locations, franchises or bulk profile management.
+- Website creation, paid ads, local citation building or full SEO campaign.
+- Address rental, virtual office, signage or other eligibility-related costs.
+
+**Client must provide**
+- Correct legal/real-world business details and proof of eligibility if Google requests it.
+- Access/invitation to the Google account or profile; never share a password in chat.
+- Logo and up to 10 suitable images, service list, hours and service-area details.
+- Approval of the final business description and categories.
+
+**Completion / acceptance**
+- Work is complete when the agreed profile fields have been configured and the handover checklist is delivered.
+- Google verification/review time is outside the service provider's control and is not a completion dependency.
+- One consolidated revision is included; additional changes are chargeable.
+
+### Package 2 — Business Website (up to 5 pages)
+**Price:** ₹14,999 one-time
+
+**Included**
+- One responsive informational business website, up to 5 standard pages (for example: Home, About, Services, Gallery, Contact).
+- One agreed visual direction based on a starter/template-led design, customized with the client's brand colors, logo and supplied content.
+- Mobile, tablet and desktop responsive layouts.
+- Navigation, footer, contact details and up to 2 prominent call-to-action placements per page.
+- One contact/lead form (email notification or an agreed supported integration; paid services may cost extra).
+- WhatsApp click-to-chat button with one client number and one standard enquiry message.
+- Google Maps embed for one business location, where applicable.
+- Basic on-page SEO setup for the 5 pages: page titles, meta descriptions, heading hierarchy, image alt text for supplied images and clean URLs where supported.
+- Basic favicon/social sharing image placement using client-supplied brand assets.
+- Basic analytics/Search Console setup assistance if the client provides the required accounts/access.
+- Deployment to one agreed hosting account/platform.
+- One consolidated revision round after the first complete preview.
+- 30 calendar days of post-launch bug-fix support for defects in delivered scope.
+- Basic handover guide and one 30-minute walkthrough.
+
+**Not included**
+- Domain registration, hosting plan, business email, premium themes/plugins, paid fonts, stock photos/videos or third-party subscription fees.
+- E-commerce, cart, checkout, payment gateway, customer accounts, membership, booking engine, LMS, CRM, inventory or custom dashboard.
+- Custom backend/database, admin panel or complex API integrations.
+- Copywriting from scratch, translation/multilingual pages, professional photography, video editing or logo/brand identity.
+- More than 5 pages, multiple language versions, multiple business locations or separate microsites.
+- Ongoing SEO, backlink building, Google Business Profile management or paid advertising.
+- Unlimited revisions, continuous content updates or new features after sign-off.
+- Guaranteed search ranking, traffic, enquiries, conversions or sales.
+
+**Client must provide**
+- Final business name, contact information, address/service area and service descriptions.
+- Logo, brand colors (if available), page text and images; content must be owned/licensed by the client.
+- Domain/hosting account access or approval to purchase these directly.
+- Form recipient email, WhatsApp number, map location and any required policy/legal text.
+- Feedback consolidated into one revision list within the agreed review window.
+
+**Completion / acceptance**
+- Website is complete when the agreed five-or-fewer pages are published to the agreed hosting destination, core links/forms are tested, and handover is provided.
+- The 30-day support period covers defects in agreed functionality, not new requests, third-party outages or client content changes.
+
+### Package 3 — Complete Digital Launch
+**Price:** ₹17,999 one-time — Most Popular
+
+**Included**
+- All deliverables in Package 1 (one Google Business Profile location).
+- All deliverables in Package 2 (one responsive website, up to 5 standard pages).
+- Basic on-page SEO for the agreed website pages.
+- Consistent name, address, phone and website details across the website and Google profile based on client-approved information.
+- One WhatsApp lead path from the website.
+- One consolidated revision round for the combined project.
+- 30 calendar days of post-launch website bug-fix support.
+- One combined handover checklist and 30-minute walkthrough.
+
+**Not included**
+- Every exclusion listed in Packages 1 and 2.
+- Paid advertising, ongoing SEO, monthly posting, review management or guaranteed leads/rankings.
+- Domain, hosting, email, paid tools, professional content production or third-party fees.
+- Additional branches, pages, languages, custom backend, e-commerce or admin panel.
+
+**Bundle value**
+- Standalone list price: ₹4,999 + ₹14,999 = ₹19,998.
+- Bundle price: ₹17,999.
+- Bundle saving: ₹1,999.
+- The saving applies only when both components are purchased together in the same project.
+
+**Completion / acceptance**
+- Both the agreed website scope and agreed Google profile setup/optimization tasks are delivered.
+- Google verification remains controlled by Google and is not guaranteed.
+
+### Package 4 — Website + Custom Admin Panel
+**Price:** Starting at ₹34,999; final quote after discovery
+
+**Included in the starting scope (only when confirmed in the signed proposal)**
+- One responsive business website, up to 5 standard public pages.
+- One basic admin login/role for one administrator.
+- One agreed content-management workflow for up to 2 content types (for example, services and testimonials).
+- Create, view, edit and delete for the agreed content types.
+- Basic form validation and user-friendly empty/error/success states.
+- Basic access control using the selected platform's supported authentication.
+- Deployment to one agreed hosting environment.
+- Basic setup documentation and one admin walkthrough.
+- 30 calendar days of bug-fix support for the delivered scope.
+
+**Not included in the starting price unless written into the quote**
+- Multiple roles/permissions, audit logs, advanced analytics, workflow approvals or multi-tenant architecture.
+- E-commerce, payments, subscriptions, invoices, inventory, booking, CRM or ERP.
+- Complex integrations, data migration, bulk imports, custom reporting or exports.
+- Native mobile applications, offline sync, real-time collaboration or advanced notifications.
+- Security/compliance certification, penetration testing, legal compliance review or 24/7 support.
+- Hosting, domain, database usage, email/SMS/API charges and paid software licences.
+
+**Client must provide**
+- Written list of admin users, content types, fields, permissions and workflows.
+- Sample content/data, branding and required integrations.
+- Account ownership and billing details for hosting and third-party services.
+
+**Acceptance**
+- The signed scope checklist and agreed workflows pass the demonstration test cases.
+- Any feature not named in the signed scope is a change request and requires a separate estimate.
+
+### Package 5 — Business Mobile App (MVP)
+**Price:** Starting at ₹59,999; final quote after discovery
+
+**Included in the starting scope (only when confirmed in the signed proposal)**
+- One small MVP for one agreed platform or cross-platform implementation, as specified in the quote.
+- Up to 8 agreed app screens using a standard design system.
+- One basic authentication method only if specified in the proposal.
+- One basic backend/data workflow for the agreed use case.
+- Basic input validation, loading, empty and error states.
+- Build and test on agreed representative devices/emulators.
+- One test build and one consolidated UI correction round.
+- Basic setup/handover notes.
+
+**Not included in the starting price unless written into the quote**
+- Both iOS and Android store submissions, store account fees or guaranteed store approval.
+- Complex real-time chat, maps/navigation, payments, subscriptions, streaming, social feeds or offline-first sync.
+- Advanced admin panel, analytics, AI features, extensive integrations or large-scale backend architecture.
+- Content entry, photography, translation, legal/privacy policy drafting or compliance certification.
+- Ongoing server costs, push notification provider fees, SMS/OTP charges, maps/API usage and maintenance.
+- Guaranteed downloads, user growth, revenue or app-store ranking.
+
+**Client must provide**
+- Product requirements, user journeys, screen list, brand assets and sample content.
+- Developer/store accounts owned by the client if publishing is requested.
+- Privacy policy/terms and any legal approvals applicable to the business.
+
+**Acceptance**
+- The agreed MVP build passes the signed test checklist on the agreed target platform(s).
+- Publishing and store review are separate dependencies controlled by the platform.
+
+### Package 6 — Local SEO & Google Profile Management
+**Price:** Starting at ₹7,999/month; recurring retainer
+
+**Included in the starter monthly scope**
+- One business location and one website.
+- Initial monthly priority plan and agreed keyword/theme focus (up to 5 themes).
+- Google Business Profile health check and optimization recommendations.
+- Up to 4 Google Business Profile posts per month using client-approved information/assets.
+- Basic on-page recommendations for up to 3 existing pages per month; implementation only where access and scope permit.
+- Review monitoring guidance and draft responses for up to 10 new reviews/month; client approves and posts unless account access and authorization are agreed.
+- Monthly summary report covering work completed, observations and next actions.
+- One 30-minute monthly review call.
+
+**Not included**
+- Guaranteed rankings, traffic, calls, leads or revenue.
+- Paid ads/media spend, backlinks purchased, paid directories or third-party tools.
+- New website pages, major development, redesign or technical migrations.
+- Professional photography/video, long-form content production or unlimited blog posts.
+- Multiple locations, multiple websites, reputation crisis management or review removal guarantees.
+- Work beyond the stated monthly caps.
+
+**Term and cancellation**
+- Billed monthly in advance.
+- Recommended initial engagement: 3 months to allow consistent execution and review; do not claim guaranteed results within that period.
+- Either party may stop renewal with 15 days' written notice before the next billing date.
+- Unused monthly deliverables do not roll over unless agreed in writing.
+
+### Package 7 — Website Care & Maintenance
+**Price:** Starting at ₹1,999/month; recurring retainer
+
+**Included in the starter monthly scope**
+- One small business website on one hosting environment.
+- Monthly uptime/availability spot check and basic form/CTA test.
+- One scheduled backup check where the hosting/platform supports it.
+- Basic dependency/platform update review; updates applied only after compatibility/safety checks.
+- Up to 30 minutes of minor text/image/contact-detail edits per month.
+- Basic broken-link and visible error check.
+- Monthly short status note.
+- Response to routine requests within 2 business days (response target, not guaranteed resolution time).
+
+**Not included**
+- Hosting/domain/email renewal charges, paid licences or third-party service fees.
+- New pages, redesign, feature development, integrations or content writing.
+- Malware cleanup, hacked-site recovery, emergency incident response or forensic investigation.
+- Major version migrations, database repair, performance engineering or accessibility/legal audits.
+- Unlimited edits, 24/7 monitoring or guaranteed uptime.
+- Websites not originally built by Anshik Digital Solutions unless separately audited and accepted.
+
+**Term and cancellation**
+- Billed monthly in advance.
+- Month-to-month service; cancellation with 15 days' written notice before next billing date.
+- Monthly edit allowance does not roll over.
+
+## 2B. Universal project rules and definitions
+
+### What counts as a page?
+A page is one distinct public URL with its own primary content. Repeated sections, pop-ups, legal pages, language variants and campaign landing pages may count separately if they require distinct design/content work. Confirm the page list in writing before the project starts.
+
+### What counts as a revision?
+A revision is one consolidated list of changes to the agreed deliverables after a preview. A new page, new feature, changed business direction, new workflow, replacement of already-approved content or redesign is not a minor revision and may be quoted as a change request.
+
+### Support vs. maintenance
+- Bug-fix support covers defects in the agreed delivered scope during the stated support window.
+- Maintenance is a separate recurring service with only the monthly allowance written in its package.
+- Third-party outages, policy changes, account suspensions and client-side modifications are outside the provider's direct control.
+
+### Client responsibilities and project pause
+The client must supply accurate content, approvals, access and legally usable assets. If required inputs or feedback are delayed, delivery dates move accordingly. Work may pause when invoices are overdue or required approvals/access are missing.
+
+### Change requests
+Every out-of-scope request must receive a written description, price and timeline impact. Work on it begins only after client approval. Do not silently include additional work in the fixed package.
+
+### No false promises
+Never guarantee Google verification, Google rankings, app-store approval, traffic, calls, leads, conversions, revenue, uptime beyond the hosting provider's SLA, or a fixed result from SEO.
+
+### Public-facing disclosure
+Show a concise “What's included” and “Not included” summary on the website, with a link/accordion to full package details. Include final scope, exclusions, third-party costs, payment milestones and cancellation terms in each client quotation/statement of work.
+
+
 ## 3. Optional add-ons (quote separately)
 - Additional standard website page: from ₹1,499/page.
 - Additional revision rounds or major design changes: estimate before work begins.
