@@ -47,6 +47,18 @@ Do not put all seven into the original three-card grid without a deliberate, res
 6. Ensure WhatsApp CTAs continue to use the existing contexts and the correct service enquiry message.
 7. Add a separate advanced/ongoing services section only if its content and responsive layout are complete.
 
+
+### B1. Package detail presentation (mandatory)
+1. Use `PRICING_STRATEGY.md` sections “Client-facing package scope sheets” and “Universal project rules” as the only source for package inclusions/exclusions.
+2. For every purchasable package, expose clearly separated “What's included” and “Not included” details. Use accessible accordions/details panels or dedicated package-detail sections; do not hide material exclusions in tiny text.
+3. Show the scope limits near the price: page count, locations, revisions, support duration, monthly caps and billing frequency as applicable.
+4. Distinguish fixed-price packages from “Starting at” custom quotes. Do not imply the starting price covers features expressly excluded from the starting scope.
+5. For recurring packages, show monthly billing, included monthly allowance, cancellation/term conditions and non-rollover rule.
+6. Add a concise universal note covering GST/third-party costs, client-provided content/access, change requests and no-guarantee statements.
+7. Ensure the same scope information is available in a print-friendly/downloadable quotation or package details view if the site already supports such output; do not invent an order/payment workflow.
+8. Keep the mobile experience readable and keyboard accessible. Accordions must expose expanded/collapsed state to assistive technology.
+9. Do not advertise advanced or recurring packages as active until the owner confirms operational capacity and approves the public copy.
+
 ### C. Update admin panel
 1. Update fallback/default catalogue values to match the canonical catalogue.
 2. Make billing type visible/editable if introduced.
@@ -80,6 +92,11 @@ Do not change historical records or unrelated client project prices.
 
 ### F. QA checklist
 - [ ] Public page shows the correct three core prices.
+- [ ] Every advertised package has visible, accurate What's Included / Not Included details.
+- [ ] Scope caps (pages, locations, revisions, support, monthly limits) are visible before enquiry.
+- [ ] Recurring packages clearly show monthly billing, term/cancellation and non-rollover terms.
+- [ ] Custom packages are labelled Starting at and do not imply unscoped features are included.
+- [ ] Universal tax, third-party cost, client responsibility and change-request disclosures are present.
 - [ ] Prices remain correct when Firestore is unavailable (fallback mode).
 - [ ] Prices remain correct when Firestore has the new catalogue.
 - [ ] Existing custom services still render.
